@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebGIS Peta Digital Boyolali</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .hero img {
+      height: 500px;
+      object-fit: cover;
+    }
+
+    #gallery img {
+      transition: 0.3s;
+    }
+
+    #gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-card {
+        min-width: 250px;
+        border-radius: 15px;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+
+    .gallery-card img {
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .d-flex::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    .d-flex::-webkit-scrollbar-thumb {
+        background: #fd0da1;
+        border-radius: 10px;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+    section {
+        scroll-margin-top: 80px;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #f5f7fa, #e4ecf7);
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    h1, h2 {
+      font-weight: bold;
+    }
+
+    .hero {
+      position: relative;
+      padding: 0 !important; 
+      margin-top: 70px; 
+    }
+
+    .hero img {
+      width: 100%;
+      height: 600px;
+      object-fit: cover;
+      background-position: bottom;
+      display: block; 
+    }
+
+    .hero {
+      position: relative;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      background: rgba(0,0,0,0.4);
+      padding: 20px 10px;
+      border-radius: 15px;
+    }
+
+    .hero-overlay h1 {
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .hero-overlay p {
+      font-size: 18px;
+    }
+    .about-box {
+      background: #ffffff;;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .about-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .gallery-card {
+      min-width: 250px;
+      border-radius: 15px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .gallery-card:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-card img {
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .d-flex::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .d-flex::-webkit-scrollbar-thumb {
+      background: #d28cc5;
+      border-radius: 10px;
+    }
+
+    #about {
+      background: #95d6d6;
+    }
+
+    #gallery {
+      background: #94bcbd;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section {
+      scroll-margin-top: 80px;
+    }
+
+    .navbar .btn {
+      transition: 0.3s;
+    }
+
+    .navbar .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .nav-link.active {
+      background-color: #94bcbd !important;
+      color: white !important;
+      border-radius: 50px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #587474;
+      margin-top: 1px;
+    }
+    .btn-primary {
+  background-color: #00bcd4 !important;
+    }
+
+    </style>
+    </head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100" tabindex="0">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white navbar-light shadow fixed-top">
+  <div class="container">
+    
+    <!-- Judul -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logopeta.png" width="30" height="30" style="margin-right:8px;">
+      WebGIS Peta Digital Kabupaten Boyolali
+    </a>
+
+    <!-- Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+ <ul class="navbar-nav ms-auto gap-2">
+
+  <li class="nav-item">
+    <a class="nav-link btn btn-outline-primary rounded-pill px-3" href="#home">Home</a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link btn btn-outline-primary rounded-pill px-3" href="#about">About</a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link btn btn-outline-primary rounded-pill px-3" href="#gallery">Gallery</a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link btn btn-outline-primary rounded-pill px-3" href="#lokasi">WebGIS</a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link btn btn-outline-primary rounded-pill px-3" href="#contact">Contact</a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link btn btn-outline-primary rounded-pill px-3" href="home.html" target="_blank">CV</a>
+  </li>
+
+</ul>
+  </div>
+</nav>
+</body>
+<!-- Navbar end -->
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>WebGIS Peta Digital Kabupaten Boyolali</h1>
+    <p>Visualisasi Kepadatan Penduduk & Lokasi Penting</p>
+  </div>
+  <img src="kabboyolali.png" class="w-100">
+</section>
+<!-- Hero Section end-->
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <div class="col">
+        <h1>About This Website</h1>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="about-box">
+          <p>
+            Website ini merupakan peta digital yang menyajikan informasi kepadatan penduduk tiap kecamatan di Kabupaten Boyolali. 
+            Data ditampilkan secara visual sehingga memudahkan analisis wilayah padat dan tidak padat.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="about-box">
+          <p>
+            Website ini juga menampilkan lokasi penting seperti fasilitas umum dan pusat pelayanan. 
+            Tujuannya untuk membantu pengambilan keputusan berbasis data spasial.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- About end -->
+
+<!-- Gallery -->
+<section id="gallery" class="pt-5">
+  <div class="container">
+
+    <!-- Judul -->
+    <div class="text-center mb-3">
+      <h2>Gallery</h2>
+      <p>Tempat Penting di Kabupaten Boyolali</p>
+    </div>
+
+    <!-- Slider Horizontal -->
+    <div class="d-flex overflow-auto gap-4 pb-3">
+
+      <!-- Card 1 -->
+      <div class="card gallery-card">
+        <img src="g1.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Kantor Bupati Boyolali</h6>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card gallery-card">
+        <img src="g2.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Simpang Lima</h6>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card gallery-card">
+        <img src="g3.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Masjid Gede Boyolali</h6>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card gallery-card">
+        <img src="g4.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Pasar Sunggingan</h6>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card gallery-card">
+        <img src="g5.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Umbul Pengging</h6>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card gallery-card">
+        <img src="g6.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Waduk Cengklik</h6>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="card gallery-card">
+        <img src="g7.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Taman Irung Petruk</h6>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="card gallery-card">
+        <img src="g8.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Monumen Susu Tumpah</h6>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="card gallery-card">
+        <img src="g9.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">RSUD Pandanarang</h6>
+        </div>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="card gallery-card">
+        <img src="g10.jpg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6 class="card-title">Taman Indrokilo</h6>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- Gallery end-->
+
+<!-- webgis -->
+<section id="lokasi" class="py-5" style="background-color:#95d6d6;">
+  <div class="container">
+    <!-- Judul -->
+    <div class="row text-center mb-4">
+      <div class="col">
+        <h2 class="fw-bold">Peta Kepadatan Penduduk dan Lokasi Penting</h2>
+        <p class="text-muted">
+Menampilkan sebaran kepadatan penduduk serta lokasi fasilitas penting di Kabupaten Boyolali
+</p>
+      </div>
+    </div>
+    
+    <!-- Peta -->
+    <div class="row">
+      <div class="col">
+        <div class="shadow rounded-4 overflow-hidden">
+          <iframe 
+            src="webgisbyl/index.html" 
+            width="100%" 
+            height="500px" 
+            style="border:none;">
+          </iframe>
+        </div>
+      </div>
+
+  </div>
+</section>
+<!-- webgis end -->
+
+<!-- Contact -->
+<section id="contact" class="py-5" style="background-color:#94bcbd;">
+  <div class="container">
+    
+    <div class="row text-center mb-4">
+      <div class="col">
+        <h2>Contact Us</h2>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <form>
+
+          <!-- Nama -->
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold">Nama Lengkap</label>
+            <div class="input-group">
+              <span class="input-group-text">👤</span>
+              <input type="text" class="form-control" id="name" placeholder="Masukkan nama lengkap">
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <div class="input-group">
+              <span class="input-group-text">📩</span>
+              <input type="email" class="form-control" id="email" placeholder="Masukkan email">
+            </div>
+          </div>
+
+        <!-- Pesan -->
+        <form onsubmit="kirimPesan(event)">
+          <div class="mb-3">
+            <label for="pesan" class="form-label fw-semibold">Pesan</label>
+            <textarea class="form-control" id="pesan" rows="3" placeholder="Tulis pesan Anda..."></textarea>
+          </div>
+          <p id="status" style="color: rgb(155, 192, 208); font-weight: bold;"></p>
+          
+          <!-- Button -->
+          <button type="submit" class="btn btn-primary w-100 rounded-pill">
+            Kirim Pesan 
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Contact End -->
+
+<!-- footer -->
+<footer>
+        <p>Copyright & copy; 2026 Faradilla Aulia Kusumawardani</p>
+    </footer>
+<!-- footer End -->
